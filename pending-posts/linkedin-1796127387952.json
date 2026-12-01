@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "IT risk management basics for people new to the field",
+  "text": "The biggest trap for someone new to IT risk management is obsessing over heatmaps instead of system inventories. \n\nA 5x5 matrix looks tidy in a slide deck. But it is useless if you cannot answer who owns the box under the desk running a legacy billing script. Risk is not an abstract math problem. It starts with knowing what assets exist, who has root access, and what breaks if the database goes dark at 2 a.m.\n\nWhen an auditor reviews your risk register, they do not just read your likelihood scores. They pick three critical risks and ask for evidence of the mitigating controls. If your register says a high-risk database gets daily encrypted backups, they will ask for the restoration logs. If you do not have a ticket showing that a test restore actually worked, the rating on your spreadsheet means nothing.\n\nStart small. Map the asset to an owner. Identify the actual failure mode, like an unpatched hypervisor or an orphaned service account. Then find out if anyone is actually monitoring the control.\n\nHow long does it usually take your team to track down the actual system owner when an unpatched server flags on a scan?\n\n#GRC #RiskManagement #InformationSecurity",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 68
+}
