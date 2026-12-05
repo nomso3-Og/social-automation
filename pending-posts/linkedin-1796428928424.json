@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "ISO 27001 implementation lessons",
+  "text": "Most ISO 27001 implementations fail to become operational because teams write policies for an auditor instead of the people running the systems.\n\nI see this happen constantly with change management. An organization adopts a template policy requiring two management approvals for every firewall rule change. Six months later, the service desk has three hundred emergency changes logged without sign-offs because the real-world CAB only meets once a month and production outages cannot wait. \n\nAuditors do not fail you for having a simple, realistic process. They fail you for having an ambitious process on paper that your IT staff quietly bypasses to get work done.\n\nIf your policy states that user access is reviewed quarterly across all SaaS systems, you need the ticket logs, the CSV exports, and the manager confirmations to prove it happened four times. If you only review Active Directory because the sales team never answers your emails about the CRM, your audit evidence will fall apart.\n\nKeep control language bare-bones. Write down what your IT team can actually sustain on an average Tuesday, not an idealized standard borrowed from a template.\n\nWhich ISO 27001 control created the most manual overhead for your IT team once the initial audit was over?\n\n#ISO27001 #GRC #InformationSecurity",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 69
+}
