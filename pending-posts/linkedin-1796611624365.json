@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "NIST CSF updates and adoption",
+  "text": "The shift in the NIST Cybersecurity Framework to include Govern alongside Identify, Protect, Detect, Respond, and Recover changes who has to sit in audit interviews.\n\nBefore that addition, a lot of IT teams treated the framework like an infrastructure checklist. Protect meant MFA and patching schedules. Detect meant your SIEM alerts. You could implement most of it inside the IT department without ever knocking on legal's door or talking to executive leadership.\n\nGovern breaks that habit. It demands proof of organizational context, formal risk strategy, and supply chain oversight.\n\nThis is where adoption trips up. When auditors evaluate Govern, they do not want a firewall screenshot. They ask who determined the organization's risk tolerance, how often leadership reviews that threshold, and who formally accepts residual risk. If IT owns framework adoption on its own, those questions hit a dead end. Technical teams end up drafting governance policies they have no authority to enforce.\n\nAdopting the framework properly means pushing those governance categories out of the server room and into the business units where they belong.\n\nWho in your organization actually signs off on the risk acceptance when IT cannot patch a legacy system?\n\n#GRC #NIST #InformationSecurity",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 70
+}
