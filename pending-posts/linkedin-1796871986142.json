@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "SOC 2 audits and readiness checklist",
+  "text": "Most teams prep for a SOC 2 audit by writing policies, but policies rarely fail an audit. Evidence trails do.\n\nThe auditor asks for a sample of ten offboarded employees from last quarter. You pull the list from HR. Then you pull the deprovisioning timestamps from your identity provider and GitHub. \n\nThis is where audits fall apart.\n\nHR recorded the termination on a Friday afternoon. IT disabled the account the following Tuesday because nobody submitted an offboarding ticket until Monday morning. That gap is an automatic audit exception. It does not matter that your written policy mandates immediate revocation. The system log proves it did not happen.\n\nA practical readiness checklist is not a list of documents to write. It is a dry run of your evidence collection. \n\nCheck that branch protection rules strictly block unapproved pull requests on production repositories. Confirm that your quarterly user access reviews include proof of reviewer sign-off, not just an exported CSV sitting in a shared drive. Pull ten random support tickets, check the timestamps against your system logs, and find the discrepancies before your auditor does.\n\nAuditors test the gap between what your ticket says and what your log recorded.\n\nHow many days typically pass between HR marking an employee as terminated and IT receiving the offboarding ticket?\n\n#SOC2 #GRC #Audit",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 71
+}
