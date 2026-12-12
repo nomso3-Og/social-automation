@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "cybersecurity governance in IT teams",
+  "text": "Most IT teams run into cybersecurity governance when an auditor asks for evidence that nobody was assigned to collect.\n\nPolicies written in a vacuum are useless. If GRC writes an access control standard, but it never gets mapped to an Active Directory group or an endpoint profile, it is just shelfware. Sysadmins do not read forty-page policy binders. They work out of queues.\n\nReal governance happens inside the IT workflow. It looks like a change request template that refuses to submit without a backout plan. It looks like an offboarding script that logs its run time and revokes SSO sessions automatically, rather than a manual checklist someone forgot to finish on a Friday afternoon. When governance works, the audit trail is simply a byproduct of daily operations, not a frantic week spent gathering screenshots before an audit window closes.\n\nBridge the gap between written policy and administrative controls. If the system cannot enforce it, do not expect an engineer under pressure to remember it.\n\nWhich operational control in your queue causes the biggest gap between what policy requires and what IT actually does?\n\n#GRC #InfoSec #ITsupport",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 72
+}
