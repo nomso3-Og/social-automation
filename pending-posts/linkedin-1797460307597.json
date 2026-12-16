@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "common gaps in AML/BSA compliance programs",
+  "text": "AML and BSA programs rarely fail because the written policy was missing. They fail in the data pipeline between core systems and the monitoring engine.\n\nThe most common gap examiners cite is unverified threshold tuning. Someone set a transaction monitoring rule years ago during onboarding, but nobody documented the mathematical rationale for that specific dollar amount. The result is alert debt. Analysts drown in false positives, which leads to rushed reviews. Clearing an alert with two words and no attached transaction history works until an auditor pulls the sample.\n\nThe technical side has its own trap: ingestion drift. When a core transaction database updates its schema, batch jobs can silently truncate or drop fields. Beneficiary address lines or country codes disappear before the record reaches the sanctions screening tool. The engine returns zero hits. It looks like clean traffic, but the query was simply evaluating empty fields.\n\nWhen was the last time your team audited the raw data inputs feeding your transaction screening engine to verify no fields were being truncated?\n\n#compliance #risk #audit",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 73
+}
