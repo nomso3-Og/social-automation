@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "how to read a compliance audit finding",
+  "text": "Here is how to read a compliance audit finding before you start arguing with the auditor.\n\nMost engineers immediately jump to the recommendation and get defensive. They want to explain why an unpatched staging server behind a VPN poses zero actual risk. That is wasted effort.\n\nLook at the condition first. The condition is the raw evidence. It is the screenshot, the pull request without a peer approval tag, or the list of three disabled AD accounts that still had active cloud licenses. Verify the data. Did the auditor pull the wrong sample? Did they mistake a service account for an interactive user? If the facts are wrong, correct them immediately with system logs.\n\nIf the facts are right, check the criteria. This is where most teams get caught. An auditor rarely writes you up against an abstract security framework. They write you up against your own documentation. You wrote an internal policy stating all tier-one assets patch within fourteen days, and your own report showed day sixteen. You did not fail a regulatory standard. You broke your own promise.\n\nStop debating the risk rating until you have separated the factual sample from the policy requirement. Fix the rule, fix the workflow, or accept that the evidence speaks for itself.\n\nHow often do your audit findings trace back to an overly strict internal policy rather than an external framework requirement?\n\n#GRC #audit #compliance",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 74
+}
