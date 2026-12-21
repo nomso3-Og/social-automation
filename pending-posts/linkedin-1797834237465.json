@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "GRC frameworks and how they relate to each other (ISO 27001, NIST CSF, SOC 2)",
+  "text": "If you manage IT systems and compliance audits simultaneously, ISO 27001, SOC 2, and NIST CSF usually feel like answering the same question in three different accents.\n\nThey are not competing frameworks. They solve three different operational problems.\n\nNIST CSF is your internal blueprint. It gives you an operational structure, from Identify down to Recover, to measure your posture. Nobody hands you an accredited badge for it. It exists so leadership and IT speak the same language about where the technical gaps are.\n\nISO 27001 is about governance. It forces you to prove you have a functioning Information Security Management System. An accredited auditor checks whether leadership reviews risks, assigns ownership, and updates documentation before they even evaluate your technical controls.\n\nSOC 2 is an attestation for your customers. A CPA firm audits your actual operational history over a set observation period. They inspect your Jira tickets, identity provider logs, and employee termination timestamps to verify that your team followed its stated controls every single week.\n\nThe trap is treating them as three separate engineering projects. If you build one offboarding process for ISO and a separate checklist for SOC 2, your service desk will burn out. Build the operational control once inside your daily IT tools, map it across all three, and pull evidence from that single source.\n\nHow many times did your team have to pull the exact same user access evidence this year just to satisfy different framework audits?\n\n#GRC #ISO27001 #SOC2",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 75
+}
