@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "IT risk management basics for people new to the field",
+  "text": "If you are new to IT risk management, the biggest trap is treating the risk register like a creative writing exercise.\n\nYou do not need a spreadsheet filled with theoretical nation-state attacks. You need to know what systems you actually run and what happens when one dies.\n\nReal IT risk comes down to three concrete questions. What critical process relies on this specific asset? What realistic event knocks it offline or exposes its data? Who gets paged when that happens?\n\nNew analysts often obsess over likelihood scoring. They spend hours debating whether an unpatched switch is a 3 or a 4 on a heat map. That debate is a waste of time. What matters is that the switch sits in a closet on a single power feed, runs firmware from six years ago, and routes traffic for your billing platform. \n\nRisk is context, not math. If an application owner cannot afford four hours of downtime but only tests backups once a year, that gap is your risk. Track the asset, find the single points of failure, and document who accepts the danger of leaving it alone. Everything else is administrative noise.\n\nWhat is the single most common failure point you actually find when assessing a critical system?\n\n#GRC #RiskManagement #InformationSecurity",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 76
+}
