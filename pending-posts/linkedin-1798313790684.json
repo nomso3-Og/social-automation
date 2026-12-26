@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "ISO 27001 implementation lessons",
+  "text": "When implementing ISO 27001, the policies are rarely what causes trouble during your Stage 2 audit. The operational tickets will.\n\nYou can draft an access control policy in an afternoon. But six months later, the auditor will pull five names from your HR termination list and ask for the exact tickets that revoked their SaaS access. If a ticket is missing, or if the timestamp shows IT closed the account three weeks after the employee left, the policy does not matter. \n\nThe hardest part is bridging GRC expectations with daily service desk habits. GRC writes that privileged access gets reviewed quarterly. IT handles that by having an admin glance at an Okta group without logging the check or saving an export. When audit week arrives, nobody can prove the work occurred.\n\nMake compliance part of the IT workflow instead of an afterthought. Update your offboarding ticket templates to require a screenshot of the suspended account before the issue can transition to closed. Automate the export of user lists to a central compliance folder on the first of every month. If IT cannot locate the evidence in under five minutes, the control is broken.\n\nWhich control took the longest for your IT team to produce repeatable evidence for?\n\n#ISO27001 #GRC #audit",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 77
+}
