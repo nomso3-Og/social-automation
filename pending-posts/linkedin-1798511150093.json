@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "NIST CSF updates and adoption",
+  "text": "Adopting the NIST Cybersecurity Framework usually breaks down right at the boundary between IT operations and policy writing.\n\nMost teams handle the Protect and Detect functions well enough. You configure your endpoint agents, turn on multi-factor authentication for the VPN, and check your backup alerts every morning. That is familiar ground.\n\nThe friction always hits in the Govern and Identify functions. Leadership wants to see clean framework tiers on a dashboard. Meanwhile, the systems team is still trying to track down who owns fifty stale service accounts in Active Directory and which decommissioned subnets are still routing traffic.\n\nWhen you adopt NIST CSF, do not hand IT engineers a spreadsheet with over a hundred subcategories and ask them for evidence. They will hate it, and they will give you bare-minimum answers just to clear the ticket. \n\nStart with the work they already log. Take your existing change management tickets, patching schedules, and network diagrams, then map those directly to the framework outcomes first. You will find that your team already satisfies dozens of controls. You just never called it NIST before.\n\nWhich NIST CSF function took your team the longest to actually operationalize?\n\n#NIST #GRC #InformationSecurity",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 78
+}
