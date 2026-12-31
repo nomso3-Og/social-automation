@@ -1,0 +1,13 @@
+{
+  "platform": "linkedin",
+  "topic": "SOC 2 audits and readiness checklist",
+  "text": "A SOC 2 readiness checklist looks clean in a spreadsheet until you have to produce the actual evidence.\n\nMost teams spend weeks perfecting security policies that no auditor will scrutinize beyond a quick skim. The audit fails on operational plumbing instead.\n\nAuditors sample your everyday work. They pick twenty-five hires from the year and demand the background check completion date, the signed acceptable use policy, and the exact timestamp on their ticket for access provisioning. If HR processed the background check two days after someone started, you have an exception. \n\nThey ask for offboarding records too. An account left active in GitHub forty-eight hours after a termination date ruins an otherwise clean observation period. \n\nAnother common headache is change management. If an engineer pushed a hotfix straight to production without a documented review, the auditor will find it. A thumbs-up reaction in a direct message does not satisfy the control.\n\nClean up your ticketing workflows before you hire an assessor. Make sure timestamps in your identity provider match the resolution dates in your help desk.\n\nWhat evidence request burned the most hours during your last audit?\n\n#SOC2 #GRC #Audit",
+  "approved": false,
+  "imagePath": null,
+  "styleFlags": [],
+  "grounded": false,
+  "briefFile": null,
+  "searchQueries": [],
+  "sources": [],
+  "issueNumber": 79
+}
